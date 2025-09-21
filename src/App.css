@@ -1,0 +1,15 @@
+.book-container {
+  max-width: 100%;
+  overflow: hidden;
+}
+
+@media (max-width: 640px) {
+  .stf__wrapper {
+    margin: 0 auto;
+  }
+
+  /* Adjust flip book for touch devices */
+  .stf__item {
+    touch-action: pan-y !important;
+  }
+}
